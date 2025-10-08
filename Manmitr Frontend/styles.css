@@ -1,0 +1,488 @@
+body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .part1 {
+      background: linear-gradient(to top right, #e1f1f7, #f5f4ea, #f2e4eb);
+      padding: 58px 0 120px 80px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 30px 30px 0 280px;
+    }
+
+    .logo-container img {
+      width: 40px;
+      height: 40px;
+      object-fit: cover;
+    }
+
+    .logo-container h2 {
+      font-size: 28px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: left;
+      gap: 14px;
+      padding-left: 270px;
+      margin-top: 5px;
+    }
+
+    .tab {
+      padding: 18px 25px;
+      border-radius: 30px;
+      border: 1px solid #b8b5b5;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .tab.active {
+      color: #fff;
+      border: none;
+    }
+
+    #selfTab.active { background: #aa91f7; }
+    #youthTab.active { background: #3498db; }
+    #workTab.active { background: #ec5b4b; }
+
+    .content {
+      display: none;
+      animation: fadeIn 0.3s ease-in-out;
+      padding: 15px 60px 0 280px;
+    }
+
+    .content.active {
+      display: block;
+    }
+
+    .content h3 {
+      font-size: 30px;
+      letter-spacing: 0.6px;
+      line-height: 1.9rem;
+      font-weight: 500;
+    }
+
+    .content p {
+      font-size: 16px;
+      line-height: 1.5rem;
+      letter-spacing: 0.5px;
+    }
+
+    .content img {
+      height: 330px;
+      width: 420px;
+      float: right;
+      align-items: center;
+      padding-top: 5px;
+      padding-right: 60px;
+    }
+
+    .onboarding-container {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      padding-top: 18px;
+      padding-bottom: 45px;
+    }
+
+    .explore-button {
+      background-color: #000;
+      color: #fff;
+      padding: 15px 45px;
+      border: none;
+      border-radius: 25px;
+      font-size: 14px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .new-link {
+      color: #3a3939;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    
+/* professional Section */
+.container {
+    max-width: 1100px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .container h2 {
+    font-size: 22px;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+
+  .container h1 {
+    font-size: 30px;
+    font-weight: 550;
+    line-height: 1;
+    color: #111;
+    margin-bottom: 60px;
+  }
+
+  .section-title {
+    text-align: left;
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 20px;
+  }
+
+  .cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    flex: 1;
+    min-width: 400px;
+    background-color: #faf6cd;
+    border-radius: 14px;
+    padding: 13px 25px 35px 35px;
+    text-align: left;
+    box-shadow: 0 0 0 1px rgba(0,0,0,0.05);
+  }
+
+  .card:nth-child(2) {
+    background-color: #e6e8fd;
+  }
+
+  .card h3 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 15px;
+  }
+
+  .card .age {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+
+  .card .age::before {
+    margin-right: 6px;
+    font-size: 15px;
+  }
+
+  .card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 10px;
+  }
+
+  .card a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .card a::after {
+    content: " →";
+    font-weight: 600;
+  }
+
+  .icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #ede8bc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-top: 20px;
+    margin-right: 20px; 
+  }
+
+  .card:nth-child(2) .icon {
+    background-color: #c3c5ef;
+  }
+
+  .card-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  @media (max-width: 850px) {
+    .cards {
+      flex-direction: column;
+      align-items: center;
+    }
+    .card {
+      width: 100%;
+      min-width: unset;
+    }
+  }
+
+/*Support-container*/
+.support-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+  }
+
+.support-box {
+  display: flex;
+  align-items: center;
+  }
+
+.support-box.reverse {
+  flex-direction: row-reverse;
+  }
+
+.support-box img {
+  max-width: 100%;
+  height: auto;
+  }
+
+.img1 img {
+  width: 250px;
+  height: 300px;
+  padding-left: 100px;
+  padding-right: 80px;
+  }
+
+.img2 img {
+  width: 260px;
+  height: 300px;
+  padding-right: 120px;
+  padding-left: 20px;
+ }
+
+.img3 img {
+  width: 260px;
+  height: 300px;
+  padding-left: 100px;
+  padding-right: 60px;
+  }
+
+.support-text h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  }
+
+.support-text p {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+  line-height: 1.8rem;
+  color: #060606;
+  }
+
+.btn-group button {
+  background-color: #fffdfd;
+  color: #070707;
+  font-size: 13px;
+  font-weight: 600;
+  border: 2px solid #e8c1c1;
+  border-radius: 25px;
+  padding: 15px 25px;
+  margin-right: 20px;
+  cursor: pointer;
+  }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .support-box, .support-box .reserve {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .support-box img {
+    width: 90px;
+  }
+}
+
+/* Stats Section */
+.stats {
+  text-align: center;
+  padding: 40px 18px;
+  background: linear-gradient(to top right, #f0fcfc,#f4fae4, #fadfe7);
+}
+
+.stats img{
+   align-content: center;
+   padding: 0;
+}
+
+.stats h2 {
+  font-size: 29px;
+  margin-bottom: 6px;
+}
+
+.stats p {
+  font-size: 21px;
+  margin-bottom: 26px;
+  line-height: 1.8rem;
+  font-weight: 500;
+  color: #040404;
+}
+
+button.cta {
+  background: #111;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 40px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.stats-grid div {
+  text-align: center;
+}
+
+.stats-grid h3 {
+  font-size: 26px;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.stats-grid p{
+   font-size: 15px;
+}
+
+/* Testimonials Section */
+.testimonials {
+  padding: 40px 50px;
+  background-color: #fff;
+}
+
+.testimonials h2 {
+  margin-bottom: 20px;
+  font-size: 21px;
+  font-weight: 600;
+  padding-left: 220px;
+}
+
+.carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 10px 30px 10px;
+}
+
+.card1 {
+  width: 200px;
+  height: 340px;
+  background: linear-gradient(90deg, #fcebf4,#f9f7de);
+  border-radius: 10px;
+  padding: 25px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.card1 p {
+  font-size: 16px;
+  margin-bottom: 18px;
+  text-align: justify;
+  padding:10px;
+}
+
+.card1 span {
+  display: block;
+  font-size: 14px;
+  font-style: italic;
+  color: #555;
+  text-align: justify;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #2b2a2a;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.arrow.prev {
+  left: 10px;
+}
+
+.arrow.next {
+  right: 10px;
+}
+
+@media (max-width: 600px) {
+  .arrow {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+  }
+}
+
+/* Optional: Hide scrollbar */
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+/*footer*/
+.footer{
+  text-align: center;
+  padding-top: 26px;
+}
+.footer p{
+  font-size: 12px;
+  color: black;
+  margin-bottom: 30px;
+}
+.footer img{
+  width: 80px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 30px;
+  padding-left: 1rem;
+}

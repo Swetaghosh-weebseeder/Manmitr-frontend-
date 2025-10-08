@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manmitr</title>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<section class="part1">
+    <!-- Logo and Dynamic Title -->
+    <div class="logo-container">
+      <img src="Images/manmitrlogo (1).png" alt="logo" />
+      <h2 id="dynamic-title">manmitr</h2>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <div class="tab active" id="selfTab">self</div>
+      <div class="tab" id="youthTab">for youths</div>
+      <div class="tab" id="workTab">at work</div>
+    </div>
+
+    <!-- Self Page -->
+    <div class="content active" id="selfContent">
+      <img src="https://mindline.sg/images/landing_page_logo_general_animated.original.svg" alt="self" />
+      <h3>Welcome to manmitr,<br>your trusted first stop for<br>better mental health.</h3>
+      <p>We believe that every person in Singapore<br>deserves access to mental health support.<br>
+      mindline.sg provides free resources to help you<br>understand and manage emotional wellbeing.</p>
+      <div class="onboarding-container">
+        <button class="explore-button">Let's explore</button>
+        <a href="#" class="new-link">I'm new here</a>
+      </div>
+    </div>
+
+    <!-- Youth Page -->
+    <div class="content" id="youthContent">
+      <img src="https://mindline.sg/images/landing_page_logo_youth_animated.original.svg" alt="for youths" />
+      <h3>Mental health support,<br>designed by youth for<br>youth.</h3>
+      <p>We are here to empower young<br>people to shape<br>
+      conversations around mental health. Youth<br>mindline provides resources and an online forum<br>for you to seek help and support.</p>
+      <div class="onboarding-container">
+        <button class="explore-button">Let's explore</button>
+        <a href="#" class="new-link">I'm new here</a>
+      </div>
+    </div>
+
+    <!-- Work Page -->
+    <div class="content" id="workContent">
+      <img src="https://mindline.sg/images/landing_page_logo_workspace_animated.original.svg" alt="Mindline at Work Logo" />
+      <h3>Bringing your best self to<br>work with quick and easy<br>mental health support.</h3>
+      <p>Workplace mental health plays an important role<br>in our lives. mindline at work provides a variety<br>of tools and resources to help you cope better<br>and thrive at work.</p>
+      <div class="onboarding-container">
+        <button class="explore-button">Let's explore</button>
+        <a href="#" class="new-link">I'm new here</a>
+      </div>
+    </div>
+  </section>
+
+<!-- professional Section -->
+<section class="container">
+  <h2>First-Stop Touchpoints</h2>
+  <h1>Visit any of these in-person and digital services as a first step for <br>your mental health needs.</h1>
+
+  <div class="section-title">Speak with a professional</div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-content">
+        <div>
+          <h3>Community Outreach Teams</h3>
+          <div class="age"><img src="https://mindline.sg/assets/img/landing/fstp-user-icon.svg">For ages 12 and above</div>
+          <p>Identify your mental health needs and <br>receive basic emotional support from <br>one of the 80+ teams nationwide.</p>
+          <a href="#">Visit CREST & CREST-Youth</a>
+        </div>
+        <div class="icon"><img src="https://mindline.sg/assets/img/landing/community-outreach-icon.svg"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-content">
+        <div>
+          <h3>CHAT</h3>
+          <div class="age"><img src="https://mindline.sg/assets/img/landing/fstp-user-icon.svg">For ages 16–30</div>
+          <p>Get confidential mental health <br>assessment & support, tailored to your <br>needs as a young person.</p>
+          <a href="#">Visit CHAT</a>
+        </div>
+        <div class="icon"><img src="https://mindline.sg/assets/img/landing/imh-chat-icon.svg"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Chat with a counsellor -->
+<section class="support-container">
+  <div class="support-box reverse">
+    <div class="img1">
+      <img src="https://mindline.sg/assets/img/landing/landing-counsellor-chat.svg" alt="Counsellor illustration" />
+    </div>
+    <div class="support-text">
+      <h3>Chat with a counsellor</h3>
+      <p>Get 24-hour access to our helpline for any questions or <br>help you need with mental health.</p>
+      <div class="btn-group">
+        <button onclick="chatNow()">Chat now</button>
+        <button onclick="callHelpline()">Call national mindline 1771</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Explore services (Image on left) -->
+  <div class="support-box">
+    <div class="img2">
+      <img src="https://mindline.sg/assets/img/landing/landing-service-wayfinding.svg" alt="Explore services illustration" />
+    </div>
+    <div class="support-text">
+      <h3>Explore services near you</h3>
+      <p>Find the most suitable care & support for you or your <br>loved ones in 3 simple steps.</p>
+      <div class="btn-group">
+        <button onclick="serviceWayfinding()">Try service wayfinding</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Online safe space (Image on right) -->
+  <div class="support-box reverse">
+    <div class="img3">
+      <img src="https://mindline.sg/assets/img/landing/landing-lets-talk.svg" alt="Online safe space illustration" />
+    </div>
+    <div class="support-text">
+      <h3>Join our online safe space</h3>
+      <p>Get advice and help from our community of peer supporters <br>and therapists anonymously.</p>
+      <div class="btn-group">
+        <button onclick="exploreForum()">Explore let’s talk forum</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <h2>Not sure where to start?</h2>
+    <p>Try our online self-assessment to learn more about your mental wellness status and start exploring relevant resources.</p>
+    <button class="cta">Start free assessment</button>
+
+    <div class="stats-grid">
+      <div>
+        <img src="https://mindline.sg/original_images/verified.svg" alt="assessments verify">
+        <h3>106,636</h3>
+        <p>Assessments completed</p>
+      </div>
+      <div>
+        <img src="https://mindline.sg/original_images/circle-star.svg" alt="resourse">
+        <h3>551,997</h3>
+        <p>Resources recommended and utilised</p>
+      </div>
+      <div>
+        <img src="https://mindline.sg/original_images/heart.svg" alt="evidence">
+        <h3>100%</h3>
+        <p>Evidence based</p>
+      </div>
+    </div>
+  </section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+  <h2>Hear from your fellow mindliners</h2>
+  <div class="carousel">
+    <button class="arrow prev" onmousedown="startScroll('left')" onmouseup="stopScroll()" onmouseleave="stopScroll()">&#10094;</button>
+
+    <div class="carousel-track" id="carouselTrack">
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>What I love about let’s talk is that it helps you find a community, connection, and support even when you’re not ready to open up to the people around you.</p>
+          <span>- Janani, Undergrad</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>The site is very user friendly. I like the approach of helping me think through my problems and it makes me feel comforted.</p>
+          <span>- Anonymous</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>let's talk helped me realise that although everyone faces different challenges, we can work together to spread kindness and encourage each other.</p>
+          <span>- Charis, Poly student</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>I like the layout of the website a lot, the look and feel is so calming.</p>
+          <span>- Anonymous</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>mindline at work has a very wide range of topics and articles that may be relevant to young, aspiring workers who are striving to become leaders.</p>
+          <span>- Anonymous</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>let's talk is more than a digital platform; it's a nurturing community that promotes healing and personal growth. I'd recommend it to others.</p>
+          <span>- Alice,Undergrad</span>
+          </span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>I like that mindline is an all in one portal of mental health resources and there is a community to engage youths like me.</p>
+          <span>- Ibrahim, Young adult</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>I think mindline at work really helps to take your mind off whatever is stressing you at that moment with the variety of resources.</p>
+          <span>- Russell, Manager</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>I like using mindline as it helps to give me advice based on different topics such as academics, relationships and self care.</p>
+          <span>- Charis, Poly student</span>
+        </div>
+        <div class="card1">
+          <p>The design is very welcoming and language is easy to understand, cosy, and comforting.</p>
+          <span>- Anonymous</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>let's talk has been incredibly helpful not only for me but also for my circle. It's amazing how it fosters a sense of belonging, making us feel less alone.</p>
+          <span>- Giovannya, Postgrad student</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>mindline.sg is a great digital repository for mental health resources and makes it incredibly easy to find solutions when you are stressed or overwhelmed.</p>
+          <span>- Janani, Undergrad</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>My boyfriend tried one of the mindfulness exercise on mindline when he had difficulty breathing due to stress. It worked and he could breathe better after.</p>
+          <span>- Anonymous</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>I like the friendly chatbot, Wysa! It is fun and useful in helping me manage stress and improve my wellbeing.</p>
+          <span>- Alice, Undergrad</span>
+        </div>
+        <div class="card1">
+           <img src="https://mindline.sg/assets/icons/quote-icon.svg" alt="quote logo">
+          <p>Youth mindline has been a source of hope, guiding me towards healing and reminding me that I am never alone in my mental health journey.</p>
+          <span>- Giovannya, Postgrad student</span>
+      </div>
+      <button class="arrow next" onmousedown="startScroll('right')" onmouseup="stopScroll()" onmouseleave="stopScroll()">&#10095;</button>
+  </div>
+</section>   
+
+<!-- Footer Section -->
+<section class="footer">
+   <div class="footer-content">
+     <p>A joint initiative of</p>
+   </div>
+   <div class="footer-logo">
+      <img src="https://www.mindline.sg/_next/image?url=https%3A%2F%2Fmindline.sg%2Fassets%2Fimg%2Fmoht-logo-colored-new.png&w=1920&q=75" alt="mohit">
+      <img src="https://mindline.sg/assets/img/msf-color.svg" alt="msf">
+      <img src="https://mindline.sg/assets/img/ncss-colour.svg" alt="ncss">
+      <img src="https://mindline.sg/assets/img/imh-color.svg" alt="imh">
+   </div>
+</section>
+
+  <script src="script.js"></script>
+</body>
+</html>
